@@ -1,0 +1,38 @@
+# --- Environment & Secrets ---
+.env
+*.key.json
+cctvcall-key.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+.pytest_cache/
+
+# --- IDEs ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Logs & Temp ---
+logs/
+*.log
+temp/
+tmp/
+
+# --- Data & Models ---
+# 忽略抓取的原始數據，但保留 data 目錄結構
+data/*.xml
+data/*.json
+!data/group_data.json
+# 預測模型視情況而定，通常大型 pkl 不建議進 git
+# modules/predictor/*.pkl
+
+# --- OS ---
+Thumbs.db
+DS_Store
